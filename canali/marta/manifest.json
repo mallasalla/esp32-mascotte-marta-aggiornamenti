@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.0",
-    "file": "fw/mascotte_marta-0.8.0.bin",
-    "sha256": "85b40710505ca4ae52ceae006382b38c30ce9a4b8e67ce730933c1e97012a0cb",
-    "byte": 1722816,
-    "commit": "98025e2",
-    "novita": "Novità grosse! Quando arriva roba nuova te lo urlo con la freccia verde e aspetto che mi tocchi: niente più sorprese. Le mie frasi ora stanno in un pacchetto, Marco me le cambia senza farmi rinascere. E ho una memoria tutta mia che nessuno cancella."
+    "versione": "0.8.4",
+    "file": "fw/mascotte_marta-0.8.4.bin",
+    "sha256": "e5166f73d0b9b88280b547d3e6c33db16800f4acfd37bb9ab4338ec0656466db",
+    "byte": 1375152,
+    "commit": "b08fdee",
+    "novita": "Dal Sistema solare al brodo non si arriva piu' teletrasportati: ci si tuffa sulla Terra finche' non resta che lava, e la lava si scioglie nel brodo primordiale. Allacciare le cinture, se ne avete."
   },
   "pacchetti": [
     {
@@ -17,6 +17,37 @@
       "sha256": "43d775f99ad4377f1c82d6a7bd4cb024b511e3ed00621392a6e4b2ee5b8a020b",
       "byte": 10240,
       "commit": "cd5df96"
+    },
+    {
+      "tipo": "personaggio",
+      "id": "medusa",
+      "versione": 1,
+      "file": "pk/personaggio-medusa-1.tar",
+      "sha256": "75c4f62fb6e64f5c78849433942451b3973c73ef5f6d1ee730683012b3a5b4d3",
+      "byte": 184320,
+      "commit": "91d9835"
+    },
+    {
+      "tipo": "fondale",
+      "id": "mare",
+      "versione": 1,
+      "file": "pk/fondale-mare-1.tar",
+      "sha256": "443139e3f8febee6becd26cf688002bca8e11ec1c4f2f5b27d6536edd54effba",
+      "byte": 327680,
+      "commit": "9bd3092"
+    },
+    {
+      "tipo": "storia",
+      "id": "c1-universo",
+      "versione": 3,
+      "file": "pk/storia-c1-universo-3.tar",
+      "sha256": "873996280067c757b0ec42dfb914f89720f4796de4a34726676f2c8ea9521482",
+      "byte": 30720,
+      "commit": "57df4a1",
+      "min_firmware": "0.8.3"
     }
-  ]
+  ],
+  "scelte": {
+    "personaggio": "medusa"
+  }
 }
