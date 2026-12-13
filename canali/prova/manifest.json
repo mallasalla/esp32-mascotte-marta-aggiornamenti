@@ -35,6 +35,15 @@
       "sha256": "443139e3f8febee6becd26cf688002bca8e11ec1c4f2f5b27d6536edd54effba",
       "byte": 327680,
       "commit": "9bd3092"
+    },
+    {
+      "tipo": "storia",
+      "id": "c1-universo",
+      "versione": 1,
+      "file": "pk/storia-c1-universo-1.tar",
+      "sha256": "4d6751f784fe96da5f2743bdbebad3b1cccae1f27345a6b228033a51db622759",
+      "byte": 10240,
+      "commit": "36979f2"
     }
   ],
   "scelte": {
