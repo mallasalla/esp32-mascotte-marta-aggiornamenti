@@ -1,0 +1,12 @@
+{
+  "messaggi": [
+    {
+      "id": 1,
+      "testo": "Ciao Marta! La medusa ha imparato a leggere la posta."
+    },
+    {
+      "id": 2,
+      "testo": "Prova di velocita': partito dal PC con un comando solo."
+    }
+  ]
+}

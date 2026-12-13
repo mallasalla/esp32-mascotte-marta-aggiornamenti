@@ -1,0 +1,11 @@
+{
+  "motore": 1,
+  "firmware": {
+    "versione": "0.7.0",
+    "file": "fw/mascotte_marta-0.7.0.bin",
+    "sha256": "ff215875b51ad775f438827d68a0ae4fe2d1b0a338f61f5d718adbcdc90fc61f",
+    "byte": 1677328,
+    "novita": ""
+  },
+  "pacchetti": []
+}

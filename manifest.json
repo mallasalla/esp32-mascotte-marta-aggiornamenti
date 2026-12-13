@@ -1,0 +1,7 @@
+{
+  "firmware": {
+    "versione": "0.7.0",
+    "url": "https://raw.githubusercontent.com/mallasalla/esp32-mascotte-marta-aggiornamenti/fa05ae9d2a25ddbdb8d7459deb56b2c080b2bb4e/fw/mascotte_marta-0.7.0.bin"
+  },
+  "pacchetti": []
+}
