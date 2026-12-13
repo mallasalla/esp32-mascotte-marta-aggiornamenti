@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.0",
-    "file": "fw/mascotte_marta-0.8.0.bin",
-    "sha256": "85b40710505ca4ae52ceae006382b38c30ce9a4b8e67ce730933c1e97012a0cb",
-    "byte": 1722816,
-    "commit": "98025e2",
-    "novita": "Novità grosse! Quando arriva roba nuova te lo urlo con la freccia verde e aspetto che mi tocchi: niente più sorprese. Le mie frasi ora stanno in un pacchetto, Marco me le cambia senza farmi rinascere. E ho una memoria tutta mia che nessuno cancella."
+    "versione": "0.8.1",
+    "file": "fw/mascotte_marta-0.8.1.bin",
+    "sha256": "78241ef07fc93dc9727e47bdc3419ff26db2b8c155d69a1b25824d55c51b8dbc",
+    "byte": 1328128,
+    "commit": "647c8e2",
+    "novita": "Ho trovato un microscopio! Nella sala giochi c'e' MICROSCOPIO: appoggiami sul tavolo, premi BOOT e girami come una ghiera (orario = piu' vicino). Col dito ti sposti. Dentro c'e' il brodo primordiale, cioe' i miei bis-bis-bis-...-nonni: amebe ingorde, batteri con la bussola, virus a forma di modulo lunare. Non toccarli troppo, si spaventano. Io no, io sono evoluta."
   },
   "pacchetti": [
     {
