@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.3",
-    "file": "fw/mascotte_marta-0.8.3.bin",
-    "sha256": "7e2ffe31ff18041b6d30b883a93ed7d730520f8bc2cd7cca9bbf3d8761bfd2dc",
-    "byte": 1373856,
-    "commit": "57df4a1",
-    "novita": "La storia ora scende sulla Terra: dopo il Sistema solare c'e' il brodo primordiale al microscopio, con tutto il suo campionario di cattive abitudini. Il MICROSCOPIO lascia la sala giochi: da adesso si guadagna leggendo."
+    "versione": "0.8.4",
+    "file": "fw/mascotte_marta-0.8.4.bin",
+    "sha256": "e5166f73d0b9b88280b547d3e6c33db16800f4acfd37bb9ab4338ec0656466db",
+    "byte": 1375152,
+    "commit": "b08fdee",
+    "novita": "Dal Sistema solare al brodo non si arriva piu' teletrasportati: ci si tuffa sulla Terra finche' non resta che lava, e la lava si scioglie nel brodo primordiale. Allacciare le cinture, se ne avete."
   },
   "pacchetti": [
     {
