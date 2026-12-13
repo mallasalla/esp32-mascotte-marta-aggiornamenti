@@ -17,6 +17,18 @@
       "sha256": "43d775f99ad4377f1c82d6a7bd4cb024b511e3ed00621392a6e4b2ee5b8a020b",
       "byte": 10240,
       "commit": "cd5df96"
+    },
+    {
+      "tipo": "personaggio",
+      "id": "medusa",
+      "versione": 1,
+      "file": "pk/personaggio-medusa-1.tar",
+      "sha256": "75c4f62fb6e64f5c78849433942451b3973c73ef5f6d1ee730683012b3a5b4d3",
+      "byte": 184320,
+      "commit": "91d9835"
     }
-  ]
+  ],
+  "scelte": {
+    "personaggio": "medusa"
+  }
 }
