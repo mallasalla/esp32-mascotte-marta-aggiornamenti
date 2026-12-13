@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.2",
-    "file": "fw/mascotte_marta-0.8.2.bin",
-    "sha256": "ad6884321df578b7cdda2fffd36ab9d33e280b723d35f259d377f8e19c2677bd",
-    "byte": 1374336,
-    "commit": "3ea63c3",
-    "novita": "Nuovo nella sala giochi: il MICROSCOPIO. Appoggia la scheda, premi il pulsante e gira per zoomare sul brodo primordiale: diciassette scenette senza alcuna morale, una coppia di Dickinsonia che non vuole essere disturbata e un finale molto bianco. E il box della storia ora si apre solo partendo dal bordo, cosi' smetti di aprirlo per sbaglio."
+    "versione": "0.8.3",
+    "file": "fw/mascotte_marta-0.8.3.bin",
+    "sha256": "7e2ffe31ff18041b6d30b883a93ed7d730520f8bc2cd7cca9bbf3d8761bfd2dc",
+    "byte": 1373856,
+    "commit": "57df4a1",
+    "novita": "La storia ora scende sulla Terra: dopo il Sistema solare c'e' il brodo primordiale al microscopio, con tutto il suo campionario di cattive abitudini. Il MICROSCOPIO lascia la sala giochi: da adesso si guadagna leggendo."
   },
   "pacchetti": [
     {
