@@ -26,6 +26,15 @@
       "sha256": "75c4f62fb6e64f5c78849433942451b3973c73ef5f6d1ee730683012b3a5b4d3",
       "byte": 184320,
       "commit": "91d9835"
+    },
+    {
+      "tipo": "fondale",
+      "id": "mare",
+      "versione": 1,
+      "file": "pk/fondale-mare-1.tar",
+      "sha256": "443139e3f8febee6becd26cf688002bca8e11ec1c4f2f5b27d6536edd54effba",
+      "byte": 327680,
+      "commit": "9bd3092"
     }
   ],
   "scelte": {
