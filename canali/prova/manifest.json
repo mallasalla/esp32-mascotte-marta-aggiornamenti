@@ -39,11 +39,11 @@
     {
       "tipo": "storia",
       "id": "c1-universo",
-      "versione": 1,
-      "file": "pk/storia-c1-universo-1.tar",
-      "sha256": "4d6751f784fe96da5f2743bdbebad3b1cccae1f27345a6b228033a51db622759",
-      "byte": 10240,
-      "commit": "36979f2"
+      "versione": 2,
+      "file": "pk/storia-c1-universo-2.tar",
+      "sha256": "bba196bb1b499b345479e99fb6f57f0acfb78de227a9b781e9d210d582ce51be",
+      "byte": 20480,
+      "commit": "0108363"
     }
   ],
   "scelte": {
