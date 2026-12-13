@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.1",
-    "file": "fw/mascotte_marta-0.8.1.bin",
-    "sha256": "78241ef07fc93dc9727e47bdc3419ff26db2b8c155d69a1b25824d55c51b8dbc",
-    "byte": 1328128,
-    "commit": "647c8e2",
-    "novita": "Ho trovato un microscopio! Nella sala giochi c'e' MICROSCOPIO: appoggiami sul tavolo, premi BOOT e girami come una ghiera (orario = piu' vicino). Col dito ti sposti. Dentro c'e' il brodo primordiale, cioe' i miei bis-bis-bis-...-nonni: amebe ingorde, batteri con la bussola, virus a forma di modulo lunare. Non toccarli troppo, si spaventano. Io no, io sono evoluta."
+    "versione": "0.8.2",
+    "file": "fw/mascotte_marta-0.8.2.bin",
+    "sha256": "ad6884321df578b7cdda2fffd36ab9d33e280b723d35f259d377f8e19c2677bd",
+    "byte": 1374336,
+    "commit": "3ea63c3",
+    "novita": "Nuovo nella sala giochi: il MICROSCOPIO. Appoggia la scheda, premi il pulsante e gira per zoomare sul brodo primordiale: diciassette scenette senza alcuna morale, una coppia di Dickinsonia che non vuole essere disturbata e un finale molto bianco. E il box della storia ora si apre solo partendo dal bordo, cosi' smetti di aprirlo per sbaglio."
   },
   "pacchetti": [
     {
