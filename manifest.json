@@ -1,7 +1,8 @@
 {
   "firmware": {
-    "versione": "0.7.0",
-    "url": "https://raw.githubusercontent.com/mallasalla/esp32-mascotte-marta-aggiornamenti/fa05ae9d2a25ddbdb8d7459deb56b2c080b2bb4e/fw/mascotte_marta-0.7.0.bin"
+    "versione": "0.8.0",
+    "url": "https://raw.githubusercontent.com/mallasalla/esp32-mascotte-marta-aggiornamenti/e7ef76143cbcd6a5660e44eefbf6a0ab5168d88d/fw/mascotte_marta-0.8.0.bin",
+    "novita": "Novità grosse! Quando arriva roba nuova te lo urlo con la freccia verde e aspetto che mi tocchi: niente più sorprese. Le mie frasi ora stanno in un pacchetto, Marco me le cambia senza farmi rinascere. E ho una memoria tutta mia che nessuno cancella."
   },
   "pacchetti": []
 }

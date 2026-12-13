@@ -1,11 +1,22 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.7.0",
-    "file": "fw/mascotte_marta-0.7.0.bin",
-    "sha256": "ff215875b51ad775f438827d68a0ae4fe2d1b0a338f61f5d718adbcdc90fc61f",
-    "byte": 1677328,
-    "novita": ""
+    "versione": "0.8.0",
+    "file": "fw/mascotte_marta-0.8.0.bin",
+    "sha256": "85b40710505ca4ae52ceae006382b38c30ce9a4b8e67ce730933c1e97012a0cb",
+    "byte": 1722816,
+    "commit": "98025e2",
+    "novita": "Novità grosse! Quando arriva roba nuova te lo urlo con la freccia verde e aspetto che mi tocchi: niente più sorprese. Le mie frasi ora stanno in un pacchetto, Marco me le cambia senza farmi rinascere. E ho una memoria tutta mia che nessuno cancella."
   },
-  "pacchetti": []
+  "pacchetti": [
+    {
+      "tipo": "frasi",
+      "id": "medusa",
+      "versione": 1,
+      "file": "pk/frasi-medusa-1.tar",
+      "sha256": "43d775f99ad4377f1c82d6a7bd4cb024b511e3ed00621392a6e4b2ee5b8a020b",
+      "byte": 10240,
+      "commit": "cd5df96"
+    }
+  ]
 }
