@@ -7,5 +7,15 @@
     "byte": 1677328,
     "novita": ""
   },
-  "pacchetti": []
+  "pacchetti": [
+    {
+      "tipo": "frasi",
+      "id": "medusa",
+      "versione": 1,
+      "file": "pk/frasi-medusa-1.tar",
+      "sha256": "43d775f99ad4377f1c82d6a7bd4cb024b511e3ed00621392a6e4b2ee5b8a020b",
+      "byte": 10240,
+      "commit": "cd5df96"
+    }
+  ]
 }
