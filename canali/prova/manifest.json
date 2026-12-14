@@ -39,12 +39,12 @@
     {
       "tipo": "storia",
       "id": "c1-universo",
-      "versione": 3,
-      "file": "pk/storia-c1-universo-3.tar",
-      "sha256": "873996280067c757b0ec42dfb914f89720f4796de4a34726676f2c8ea9521482",
+      "versione": 4,
+      "file": "pk/storia-c1-universo-4.tar",
+      "sha256": "5593f52656e4e3ebaaaf1ff309f9086cf0a8889580e0e2e8bc381d899e8b235e",
       "byte": 30720,
-      "commit": "57df4a1",
-      "min_firmware": "0.8.3"
+      "commit": "24c9838",
+      "min_firmware": "0.8.5"
     }
   ],
   "scelte": {
