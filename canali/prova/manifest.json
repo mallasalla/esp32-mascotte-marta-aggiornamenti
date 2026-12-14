@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.4",
-    "file": "fw/mascotte_marta-0.8.4.bin",
-    "sha256": "e5166f73d0b9b88280b547d3e6c33db16800f4acfd37bb9ab4338ec0656466db",
-    "byte": 1375152,
-    "commit": "b08fdee",
-    "novita": "Dal Sistema solare al brodo non si arriva piu' teletrasportati: ci si tuffa sulla Terra finche' non resta che lava, e la lava si scioglie nel brodo primordiale. Allacciare le cinture, se ne avete."
+    "versione": "0.8.5",
+    "file": "fw/mascotte_marta-0.8.5.bin",
+    "sha256": "406e6241d9dc0b47fdaadad535f627d6d0cd59757f887cb3823bc4503a13f8cf",
+    "byte": 1430416,
+    "commit": "24c9838",
+    "novita": "Nuovo capitolo della storia: il calderone della strega. Si mescola il brodo, si aggiunge qualche caratteristica pescata a caso e nasce Sabrina. Ricetta non brevettata, sapore discutibile."
   },
   "pacchetti": [
     {
