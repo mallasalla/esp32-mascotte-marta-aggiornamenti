@@ -1,8 +1,8 @@
 {
   "firmware": {
-    "versione": "0.8.4",
-    "url": "https://raw.githubusercontent.com/mallasalla/esp32-mascotte-marta-aggiornamenti/119b1e4182ec2fc8d013620cbd358c52aa30f6f6/fw/mascotte_marta-0.8.4.bin",
-    "novita": "Dal Sistema solare al brodo non si arriva piu' teletrasportati: ci si tuffa sulla Terra finche' non resta che lava, e la lava si scioglie nel brodo primordiale. Allacciare le cinture, se ne avete."
+    "versione": "0.8.5",
+    "url": "https://raw.githubusercontent.com/mallasalla/esp32-mascotte-marta-aggiornamenti/9c92bf978304f70b4327374cba62970bed31c128/fw/mascotte_marta-0.8.5.bin",
+    "novita": "Nuovo capitolo della storia: il calderone della strega. Si mescola il brodo, si aggiunge qualche caratteristica pescata a caso e nasce Sabrina. Ricetta non brevettata, sapore discutibile."
   },
   "pacchetti": []
 }
