@@ -10,15 +10,6 @@
   },
   "pacchetti": [
     {
-      "tipo": "personaggio",
-      "id": "medusa",
-      "versione": 1,
-      "file": "pk/personaggio-medusa-1.tar",
-      "sha256": "75c4f62fb6e64f5c78849433942451b3973c73ef5f6d1ee730683012b3a5b4d3",
-      "byte": 184320,
-      "commit": "91d9835"
-    },
-    {
       "tipo": "fondale",
       "id": "mare",
       "versione": 1,
@@ -46,6 +37,16 @@
       "byte": 20480,
       "commit": "a6c6f96",
       "min_firmware": "0.9.0"
+    },
+    {
+      "tipo": "personaggio",
+      "id": "medusa",
+      "versione": 4,
+      "file": "pk/personaggio-medusa-4.tar",
+      "sha256": "1ad65061e91f63226d69fc11ffd68e3f98be29e06da9cef583e1fdaec6dfc015",
+      "byte": 184320,
+      "commit": "768cda4",
+      "min_firmware": "0.9.1"
     }
   ],
   "scelte": {
