@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.0",
-    "file": "fw/mascotte_marta-0.9.0.bin",
-    "sha256": "76e9dd4f9be2e76d06eefcf6e7d2ef0c469193758cb079cee93cd092a20d6b37",
-    "byte": 1461760,
-    "commit": "a6c6f96",
-    "novita": "Sabrina ha sviluppato un carattere. Non e' migliorato. Ora si ricorda di quello che le fai, se insisti diventa viola, a volte gira le spalle o se ne va offesa. Le carezze funzionano, ma ce ne vogliono una trentina. Scuoterla per farla parlare: sconsigliato."
+    "versione": "0.9.1",
+    "file": "fw/mascotte_marta-0.9.1.bin",
+    "sha256": "1e6354e62fbec8697a8caf003a5805c06648351163b9ee37e02909ccf63101c7",
+    "byte": 1500992,
+    "commit": "768cda4",
+    "novita": "Sabrina ha facce nuove e nessuna e' contenta. Se insisti si scalda, diventa viola e alla fine esplode. Poi torna, sfinita. Le carezze adesso le sente anche se vai di fretta. Non vuol dire che le piacciano."
   },
   "pacchetti": [
     {
