@@ -10,15 +10,6 @@
   },
   "pacchetti": [
     {
-      "tipo": "frasi",
-      "id": "medusa",
-      "versione": 1,
-      "file": "pk/frasi-medusa-1.tar",
-      "sha256": "43d775f99ad4377f1c82d6a7bd4cb024b511e3ed00621392a6e4b2ee5b8a020b",
-      "byte": 10240,
-      "commit": "cd5df96"
-    },
-    {
       "tipo": "personaggio",
       "id": "medusa",
       "versione": 1,
@@ -45,6 +36,16 @@
       "byte": 30720,
       "commit": "24c9838",
       "min_firmware": "0.8.5"
+    },
+    {
+      "tipo": "frasi",
+      "id": "medusa",
+      "versione": 2,
+      "file": "pk/frasi-medusa-2.tar",
+      "sha256": "1770d13930c4c083464810ad84fdf35d4d6fda5bf44cd93b1712baa42b166315",
+      "byte": 20480,
+      "commit": "a6c6f96",
+      "min_firmware": "0.9.0"
     }
   ],
   "scelte": {
