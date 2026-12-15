@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.1",
-    "file": "fw/mascotte_marta-0.9.1.bin",
-    "sha256": "1e6354e62fbec8697a8caf003a5805c06648351163b9ee37e02909ccf63101c7",
-    "byte": 1500992,
-    "commit": "768cda4",
-    "novita": "Sabrina ha facce nuove e nessuna e' contenta. Se insisti si scalda, diventa viola e alla fine esplode. Poi torna, sfinita. Le carezze adesso le sente anche se vai di fretta. Non vuol dire che le piacciano."
+    "versione": "0.9.2",
+    "file": "fw/mascotte_marta-0.9.2.bin",
+    "sha256": "6a576b0cffc4cf03bea267d65a5795712231e6187f946465fb61f3bfe195a12a",
+    "byte": 1501024,
+    "commit": "b40dc6a",
+    "novita": "Ora quando mi accarezzi ti dico cosa ne penso. Non ti piacerà."
   },
   "pacchetti": [
     {
