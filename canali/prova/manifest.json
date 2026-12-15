@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.2",
-    "file": "fw/mascotte_marta-0.9.2.bin",
-    "sha256": "6a576b0cffc4cf03bea267d65a5795712231e6187f946465fb61f3bfe195a12a",
-    "byte": 1501024,
-    "commit": "b40dc6a",
-    "novita": "Ora quando mi accarezzi ti dico cosa ne penso. Non ti piacerà."
+    "versione": "0.9.3",
+    "file": "fw/mascotte_marta-0.9.3.bin",
+    "sha256": "2f71a420bf878938c396e025a2c42dc049f3621ada3b38b7a07c692052aaacd8",
+    "byte": 1501088,
+    "commit": "b8074eb",
+    "novita": "Ora quando mi accarezzi ti dico cosa ne penso. Non ti piacerà. E ho ritrovato un centinaio di cattiverie che mi ero persa."
   },
   "pacchetti": [
     {
