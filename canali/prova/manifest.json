@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.8.5",
-    "file": "fw/mascotte_marta-0.8.5.bin",
-    "sha256": "406e6241d9dc0b47fdaadad535f627d6d0cd59757f887cb3823bc4503a13f8cf",
-    "byte": 1430416,
-    "commit": "24c9838",
-    "novita": "Nuovo capitolo della storia: il calderone della strega. Si mescola il brodo, si aggiunge qualche caratteristica pescata a caso e nasce Sabrina. Ricetta non brevettata, sapore discutibile."
+    "versione": "0.9.0",
+    "file": "fw/mascotte_marta-0.9.0.bin",
+    "sha256": "76e9dd4f9be2e76d06eefcf6e7d2ef0c469193758cb079cee93cd092a20d6b37",
+    "byte": 1461760,
+    "commit": "a6c6f96",
+    "novita": "Sabrina ha sviluppato un carattere. Non e' migliorato. Ora si ricorda di quello che le fai, se insisti diventa viola, a volte gira le spalle o se ne va offesa. Le carezze funzionano, ma ce ne vogliono una trentina. Scuoterla per farla parlare: sconsigliato."
   },
   "pacchetti": [
     {
