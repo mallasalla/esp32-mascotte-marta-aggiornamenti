@@ -29,22 +29,22 @@
       "min_firmware": "0.8.5"
     },
     {
-      "tipo": "frasi",
-      "id": "medusa",
-      "versione": 2,
-      "file": "pk/frasi-medusa-2.tar",
-      "sha256": "1770d13930c4c083464810ad84fdf35d4d6fda5bf44cd93b1712baa42b166315",
-      "byte": 20480,
-      "commit": "a6c6f96",
-      "min_firmware": "0.9.0"
-    },
-    {
       "tipo": "personaggio",
       "id": "medusa",
       "versione": 4,
       "file": "pk/personaggio-medusa-4.tar",
       "sha256": "1ad65061e91f63226d69fc11ffd68e3f98be29e06da9cef583e1fdaec6dfc015",
       "byte": 184320,
+      "commit": "768cda4",
+      "min_firmware": "0.9.1"
+    },
+    {
+      "tipo": "frasi",
+      "id": "medusa",
+      "versione": 7,
+      "file": "pk/frasi-medusa-7.tar",
+      "sha256": "d391de0a05e2063a1c0588dd3bfb53d8ae526373ef8db3d103e3973743a1c5db",
+      "byte": 20480,
       "commit": "768cda4",
       "min_firmware": "0.9.1"
     }
