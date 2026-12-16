@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.4",
-    "file": "fw/mascotte_marta-0.9.4.bin",
-    "sha256": "f2e867e08c90f0621921659e08abbd7fd9973b65bdd728d6614526dd2385c396",
-    "byte": 1503168,
-    "commit": "d224663",
-    "novita": "Novità. Se mi capovolgi, ora i messaggi si leggono dritti: almeno tu non devi fare yoga. Se mi giri sul tavolo, il mare sta fermo: avevo la nausea. La corrente è più viva, io di più. Quando ho qualcosa da dirti mi metto al centro, dove merito di stare. E mi ripeto meno: ho tanto altro da rinfacciarti."
+    "versione": "0.9.5",
+    "file": "fw/mascotte_marta-0.9.5.bin",
+    "sha256": "22a864fcb62ec23faef961a4625f5b09f1b53ba461f78bcf5e2b1852bb08ba24",
+    "byte": 1524912,
+    "commit": "09c3f45",
+    "novita": "È arrivato COLORI FLUIDI, nella sala giochi. Ho scoperto di avere due cervelli: uno lavorava, l'altro guardava. Adesso sgobbano tutti e due e i fotogrammi sono raddoppiati. Via anche il singhiozzo ogni 12 secondi: non era emozione, stavo controllando la posta. Si apre in CAMALEONTE, con colori a caso ogni volta. Se l'abbinamento non ti piace, è moda: non puoi capire."
   },
   "pacchetti": [
     {
