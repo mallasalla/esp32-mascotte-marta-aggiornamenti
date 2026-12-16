@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.3",
-    "file": "fw/mascotte_marta-0.9.3.bin",
-    "sha256": "2f71a420bf878938c396e025a2c42dc049f3621ada3b38b7a07c692052aaacd8",
-    "byte": 1501088,
-    "commit": "b8074eb",
-    "novita": "Ora quando mi accarezzi ti dico cosa ne penso. Non ti piacerà. E ho ritrovato un centinaio di cattiverie che mi ero persa."
+    "versione": "0.9.4",
+    "file": "fw/mascotte_marta-0.9.4.bin",
+    "sha256": "f2e867e08c90f0621921659e08abbd7fd9973b65bdd728d6614526dd2385c396",
+    "byte": 1503168,
+    "commit": "d224663",
+    "novita": "Novità. Se mi capovolgi, ora i messaggi si leggono dritti: almeno tu non devi fare yoga. Se mi giri sul tavolo, il mare sta fermo: avevo la nausea. La corrente è più viva, io di più. Quando ho qualcosa da dirti mi metto al centro, dove merito di stare. E mi ripeto meno: ho tanto altro da rinfacciarti."
   },
   "pacchetti": [
     {
