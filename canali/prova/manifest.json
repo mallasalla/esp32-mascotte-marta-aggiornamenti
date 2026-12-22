@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.5",
-    "file": "fw/mascotte_marta-0.9.5.bin",
-    "sha256": "22a864fcb62ec23faef961a4625f5b09f1b53ba461f78bcf5e2b1852bb08ba24",
-    "byte": 1524912,
-    "commit": "09c3f45",
-    "novita": "È arrivato COLORI FLUIDI, nella sala giochi. Ho scoperto di avere due cervelli: uno lavorava, l'altro guardava. Adesso sgobbano tutti e due e i fotogrammi sono raddoppiati. Via anche il singhiozzo ogni 12 secondi: non era emozione, stavo controllando la posta. Si apre in CAMALEONTE, con colori a caso ogni volta. Se l'abbinamento non ti piace, è moda: non puoi capire."
+    "versione": "0.9.6",
+    "file": "fw/mascotte_marta-0.9.6.bin",
+    "sha256": "d5373b7a26cd8cb8741dd788c2d31f4c3f4264820dbd47d570240170c446fa71",
+    "byte": 1534448,
+    "commit": "865adad",
+    "novita": "Nuovo gioco: FLAPPY SABRINA. Mi lanci fra le alghe e io ci lascio la faccia. Il record e' di Marco: che vergogna, battilo."
   },
   "pacchetti": [
     {
