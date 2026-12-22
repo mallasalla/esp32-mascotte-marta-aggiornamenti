@@ -41,12 +41,12 @@
     {
       "tipo": "frasi",
       "id": "medusa",
-      "versione": 10,
-      "file": "pk/frasi-medusa-10.tar",
-      "sha256": "cba5e4971f39deeccb6881a4abfb460c48ae2a16b1128a0020914522e1bbd133",
-      "byte": 61440,
-      "commit": "d224663",
-      "min_firmware": "0.9.4"
+      "versione": 11,
+      "file": "pk/frasi-medusa-11.tar",
+      "sha256": "c57c6a9d3ebaca3aa525bc6d2446b37c99f6562e63d97bf728fa3be2e469a105",
+      "byte": 81920,
+      "commit": "089e717",
+      "min_firmware": "0.9.7"
     }
   ],
   "scelte": {
