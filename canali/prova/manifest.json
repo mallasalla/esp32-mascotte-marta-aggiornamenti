@@ -1,12 +1,12 @@
 {
   "motore": 1,
   "firmware": {
-    "versione": "0.9.6",
-    "file": "fw/mascotte_marta-0.9.6.bin",
-    "sha256": "d5373b7a26cd8cb8741dd788c2d31f4c3f4264820dbd47d570240170c446fa71",
-    "byte": 1534448,
-    "commit": "865adad",
-    "novita": "Nuovo gioco: FLAPPY SABRINA. Mi lanci fra le alghe e io ci lascio la faccia. Il record e' di Marco: che vergogna, battilo."
+    "versione": "0.9.7",
+    "file": "fw/mascotte_marta-0.9.7.bin",
+    "sha256": "1f6d86ec7251ad650a9e4111398d2f0b37569eba7abff4b0c60f459151a6907a",
+    "byte": 1536352,
+    "commit": "089e717",
+    "novita": "Novita': adesso do il buongiorno. Uno al giorno, dalle 7:30 a mezzogiorno, poi chiudo lo sportello. Finche' non lo scoppi non dico altro: goditi il silenzio. Non chiamarlo affetto, e' un servizio."
   },
   "pacchetti": [
     {
